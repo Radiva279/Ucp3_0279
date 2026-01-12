@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Surat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1 class="title">Edit Surat/h1>
+    <form method="post" class="form">
+        <label>Nomor Surat:</label>
+        <input type="text" name="nomor surat" value="{{ surat.nomor_surat }}" required>
+        <label>Pengirim:</label>
+        <input type="text" name="pengirim" value="{{ surat.pengirim }}" required>
+        <label>Perihal:</label>
+        <input type="text" name="perihal" value="{{ surat.perihal }}" required>
+        <label>Tanggal Diterima:</label>
+        <input type="text" name="tanggal diterima" value="{{ surat.tanggal_diterima }}" required>
+        <div class="form-actions">
+        <button type="submit" class="btn primary">Update</button>
+        <a href="{{ url_for('index') }}"><button type="button" class="btn">Kembali</button></a>
+    </div>
+    </form>
+</div>
+</body>
+</html>
